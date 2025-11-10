@@ -1,7 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-
+use App\Http\Controllers\MogitateController;
 /*
 |--------------------------------------------------------------------------
 | Web Routes
@@ -13,6 +13,10 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/products',[MogitateController::class,'products']);
+Route::get('/products/register',[MogitateController::class , 'register']);
+
+Route::post('/register',[MogitateController::class, 'create']);
+Route::match(['get','post'],'/products/detail/{productId}',[MogitateController::class , 'indetail']);
+Route::post('/products/{productId}/update',[MogitateController::class,'update']);
+Route::post('/products/{productId}/delete',[MogitateController::class,'delete']);

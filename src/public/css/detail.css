@@ -1,0 +1,108 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.detail{
+    background-color: #f5f5f5;
+}
+
+.detail__group {
+    margin: 0 0 0 270px;
+    padding: 10px;
+}
+
+.img__group{
+    width: 340px;
+    height: 250px;
+    float: left;
+}
+
+img{
+    width:320px;
+    height: 250px;
+    padding: 0 0 15px 0 ;
+}
+
+textarea {
+    width: 680px;
+    padding: 7px 0 70px 7px;
+    border: 1.5px solid #e6e6e6;
+    margin: -3px 0 0 0 ;
+}
+
+button {
+    padding: 8px 70px;
+    border: none;
+    margin-bottom: 30px;
+}
+
+.button {
+    text-align: center;
+}
+
+.register__button {
+    background-color: #f8b500;
+    margin: 0 0 0 15px;
+}
+
+.return {
+    background-color: #dcdcdc;
+}
+
+.name-price{
+    width: 340px;
+    padding: 7px 5px;
+    margin: -3px 0 0 0;
+    border: 1.5px solid #e6e6e6;
+}
+
+.option {
+    display: flex;
+}
+
+.check {
+    margin: 0px 0 0 50px;
+}
+
+.seasons {
+    margin: 0px 0 0 10px;
+}
+
+.image-select {
+    display: none;
+}
+
+label {
+    font-size: 14px;
+    background-color: #dcdcdc;
+    padding: 3px 5px;
+    border: 3px solid silver;
+}
+
+.explain{
+    margin: 70px 0 0 0;
+}
+
+a{
+    color: blue;
+    text-decoration: none;
+}
+
+.header__products__name{
+    display: inline;
+}
+
+.image-tag{
+    color: silver;
+    display: inline-block;
+    margin: 0 0 0 10px ;
+}
+
+.delete{
+    background-color: red;
+    display: inline-block;
+    margin: -65px 0 0 1000px;
+}

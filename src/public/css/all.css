@@ -1,0 +1,16 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+
+h1{
+    color: #f8b500;
+    font-size: 23px;
+}
+
+.mogitate{
+    padding:0 0 0 20px;
+}
